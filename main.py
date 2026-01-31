@@ -1,4 +1,4 @@
-def greet():
-    return "Hello githug practice project"
+def greet(name):
+    return f"Hello {name}, welcome to PR practice!"
 
-print(greet())
+print(greet("Senior Reviewer"))
